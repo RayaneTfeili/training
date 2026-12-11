@@ -1,11 +1,11 @@
-"""Exercice 09 : supprimer les doublons d'un tableau trié.
+"""Exercise 09: Remove duplicates from a sorted array.
 
-Écris remove_duplicates(values), qui modifie en place le tableau trié afin
-que ses éléments uniques occupent son début. Renvoie le nombre k d'éléments
-uniques; seuls values[:k] doivent être considérés comme résultat.
-Utilise O(1) mémoire supplémentaire.
+Write remove_duplicates(values), which modifies the sorted array in place so
+that its unique elements occupy the beginning. Return the number k of unique
+elements; only values[:k] should be considered the result.
+Use O(1) extra space.
 """
 
 
 def remove_duplicates(values: list[int]) -> int:
-    raise NotImplementedError("À implémenter")
+    raise NotImplementedError("Implement this function")

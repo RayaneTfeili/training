@@ -1,10 +1,10 @@
-"""Exercice 02 : recherche binaire.
+"""Exercise 02: Binary search.
 
-Écris binary_search(values, target), qui renvoie un index contenant target,
-ou -1 si la cible est absente. L'entrée est triée par ordre croissant.
-Vise O(log n) en temps et O(1) en mémoire supplémentaire.
+Write binary_search(values, target), which returns an index containing
+target, or -1 if the target is absent. The input is sorted in ascending order.
+Aim for O(log n) time and O(1) extra space.
 """
 
 
 def binary_search(values: list[int], target: int) -> int:
-    raise NotImplementedError("À implémenter")
+    raise NotImplementedError("Implement this function")

@@ -1,10 +1,10 @@
-"""Exercice 15 : nombre de façons de monter un escalier.
+"""Exercise 15: Number of ways to climb stairs.
 
-Écris climbing_stairs(n), qui renvoie le nombre de façons de monter n marches
-en avançant de 1 ou 2 marches à la fois. Pour n < 0, lève ValueError.
-Vise O(n) en temps et O(1) mémoire supplémentaire.
+Write climbing_stairs(n), which returns the number of ways to climb n steps
+by taking either 1 or 2 steps at a time. Raise ValueError if n < 0.
+Aim for O(n) time and O(1) extra space.
 """
 
 
 def climbing_stairs(n: int) -> int:
-    raise NotImplementedError("À implémenter")
+    raise NotImplementedError("Implement this function")

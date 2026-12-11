@@ -1,7 +1,7 @@
-"""Exercice 13 : détecter un cycle dans une liste chaînée.
+"""Exercise 13: Detect a cycle in a linked list.
 
-Implémente has_cycle(head), qui renvoie True si la liste contient un cycle.
-Vise O(n) en temps et O(1) mémoire supplémentaire.
+Implement has_cycle(head), which returns True if the list contains a cycle.
+Aim for O(n) time and O(1) extra space.
 """
 
 from __future__ import annotations
@@ -17,4 +17,4 @@ class ListNode:
 
 
 def has_cycle(head: Optional[ListNode]) -> bool:
-    raise NotImplementedError("À implémenter")
+    raise NotImplementedError("Implement this function")

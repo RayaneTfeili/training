@@ -1,10 +1,10 @@
-"""Exercice 10 : fusionner des intervalles.
+"""Exercise 10: Merge intervals.
 
-Écris merge_intervals(intervals), qui renvoie les intervalles triés et
-fusionnés. Les intervalles qui se chevauchent ou se touchent doivent être
-fusionnés. Ne modifie pas la liste d'entrée.
+Write merge_intervals(intervals), which returns the sorted, merged intervals.
+Intervals that overlap or touch must be merged.
+Do not modify the input list.
 """
 
 
 def merge_intervals(intervals: list[list[int]]) -> list[list[int]]:
-    raise NotImplementedError("À implémenter")
+    raise NotImplementedError("Implement this function")

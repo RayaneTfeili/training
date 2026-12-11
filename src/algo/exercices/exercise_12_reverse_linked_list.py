@@ -1,7 +1,7 @@
-"""Exercice 12 : inverser une liste chaînée simplement.
+"""Exercise 12: Reverse a singly linked list.
 
-Implémente reverse_linked_list(head), qui inverse les liens et renvoie la
-nouvelle tête. Utilise O(1) mémoire supplémentaire.
+Implement reverse_linked_list(head), which reverses the links and returns
+the new head. Use O(1) extra space.
 """
 
 from __future__ import annotations
@@ -17,4 +17,4 @@ class ListNode:
 
 
 def reverse_linked_list(head: Optional[ListNode]) -> Optional[ListNode]:
-    raise NotImplementedError("À implémenter")
+    raise NotImplementedError("Implement this function")

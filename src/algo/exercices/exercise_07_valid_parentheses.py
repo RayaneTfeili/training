@@ -1,10 +1,10 @@
-"""Exercice 07 : parenthèses valides.
+"""Exercise 07: Valid parentheses.
 
-Écris is_valid_parentheses(text), qui vérifie que (), [] et {} sont ouverts
-et fermés dans le bon ordre. Tout caractère qui n'est pas un crochet peut
-être ignoré. Une chaîne vide est valide.
+Write is_valid_parentheses(text), which checks that (), [], and {} are opened
+and closed in the correct order. Any non-bracket characters may be ignored.
+An empty string is valid.
 """
 
 
 def is_valid_parentheses(text: str) -> bool:
-    raise NotImplementedError("À implémenter")
+    raise NotImplementedError("Implement this function")

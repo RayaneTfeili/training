@@ -1,12 +1,13 @@
-"""Exercice 14 : plus court chemin dans un graphe non pondéré.
+"""Exercise 14: Shortest path in an unweighted graph.
 
-Le graphe est représenté par un dictionnaire sommet -> voisins. Implémente
-shortest_path_length(graph, start, target), qui renvoie le nombre minimal
-d'arêtes entre les sommets, ou -1 si aucun chemin n'existe.
+The graph is represented by a dictionary mapping each vertex to its
+neighbors. Implement shortest_path_length(graph, start, target), which
+returns the minimum number of edges between the vertices, or -1 if no path
+exists.
 """
 
 
 def shortest_path_length(
     graph: dict[int, list[int]], start: int, target: int
 ) -> int:
-    raise NotImplementedError("À implémenter")
+    raise NotImplementedError("Implement this function")

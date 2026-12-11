@@ -1,10 +1,10 @@
-"""Exercice 05 : anagrammes.
+"""Exercise 05: Anagrams.
 
-Écris are_anagrams(first, second). Renvoie True si les textes contiennent les
-mêmes caractères alphanumériques avec les mêmes fréquences, sans tenir compte
-de la casse, des espaces ou de la ponctuation.
+Write are_anagrams(first, second). Return True if the texts contain the same
+alphanumeric characters with the same frequencies, ignoring case, spaces,
+and punctuation.
 """
 
 
 def are_anagrams(first: str, second: str) -> bool:
-    raise NotImplementedError("À implémenter")
+    raise NotImplementedError("Implement this function")

@@ -1,10 +1,10 @@
-"""Exercice 04 : palindrome.
+"""Exercise 04: Palindrome.
 
-Écris is_palindrome(text). Ignore la casse, les espaces et la ponctuation;
-les caractères alphanumériques doivent se lire de la même façon dans les
-deux sens. La chaîne vide est un palindrome.
+Write is_palindrome(text). Ignore case, spaces, and punctuation; the
+alphanumeric characters must read the same in both directions.
+An empty string is a palindrome.
 """
 
 
 def is_palindrome(text: str) -> bool:
-    raise NotImplementedError("À implémenter")
+    raise NotImplementedError("Implement this function")

@@ -1,10 +1,10 @@
-"""Exercice 06 : fusion de tableaux triés.
+"""Exercise 06: Merge sorted arrays.
 
-Écris merge_sorted_arrays(first, second), qui renvoie un nouveau tableau
-contenant tous les éléments des deux tableaux triés en ordre croissant.
-Les tableaux d'entrée sont déjà triés; ne les modifie pas.
+Write merge_sorted_arrays(first, second), which returns a new array
+containing all elements from both arrays in ascending order.
+The input arrays are already sorted; do not modify them.
 """
 
 
 def merge_sorted_arrays(first: list[int], second: list[int]) -> list[int]:
-    raise NotImplementedError("À implémenter")
+    raise NotImplementedError("Implement this function")

@@ -1,10 +1,10 @@
-"""Exercice 08 : somme maximale d'un sous-tableau.
+"""Exercise 08: Maximum subarray sum.
 
-Écris max_subarray_sum(values), qui renvoie la plus grande somme d'un
-sous-tableau contigu non vide. L'entrée vide doit lever ValueError.
-Vise O(n) en temps.
+Write max_subarray_sum(values), which returns the largest sum of a non-empty
+contiguous subarray. An empty input must raise ValueError.
+Aim for O(n) time.
 """
 
 
 def max_subarray_sum(values: list[int]) -> int:
-    raise NotImplementedError("À implémenter")
+    raise NotImplementedError("Implement this function")

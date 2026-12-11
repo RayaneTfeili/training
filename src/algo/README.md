@@ -1,119 +1,114 @@
-# Algorithmique : exercices d'entretien
+# Algorithms: Interview Practice
 
-Ce dossier contient 16 exercices classiques pour pratiquer les bases souvent
-évaluées en entretien. Essaie d'abord chaque fonction dans `exercices/`, puis
-compare ton approche avec le fichier correspondant dans `sol/`.
+This folder contains 16 classic exercises for practicing fundamentals often
+tested in interviews. Try each function in `exercices/` first, then compare
+your approach with the corresponding file in `sol/`.
 
-## Exercices
+## Exercises
 
-| # | Sujet | Technique principale |
+| # | Topic | Main technique |
 | --- | --- | --- |
-| 01 | Recherche linéaire | Parcours |
-| 02 | Recherche binaire | Diviser pour régner |
-| 03 | Two Sum | Table de hachage |
-| 04 | Palindrome | Deux pointeurs |
-| 05 | Anagrammes | Comptage / table de hachage |
-| 06 | Fusionner deux tableaux triés | Deux pointeurs |
-| 07 | Parenthèses valides | Pile |
-| 08 | Somme maximale d'un sous-tableau | Kadane / programmation dynamique |
-| 09 | Supprimer les doublons d'un tableau trié | Deux pointeurs |
-| 10 | Fusionner des intervalles | Tri et balayage |
-| 11 | Plus longue sous-chaîne sans répétition | Fenêtre glissante |
-| 12 | Inverser une liste chaînée | Pointeurs |
-| 13 | Détecter un cycle dans une liste chaînée | Lièvre et tortue |
-| 14 | Plus court chemin dans un graphe non pondéré | Parcours en largeur (BFS) |
-| 15 | Escalier | Programmation dynamique |
-| 16 | Fibonacci et coefficient binomial | Récursivité (bonus : itératif) |
+| 01 | Linear search | Traversal |
+| 02 | Binary search | Divide and conquer |
+| 03 | Two Sum | Hash map |
+| 04 | Palindrome | Two pointers |
+| 05 | Anagrams | Counting / hash map |
+| 06 | Merge two sorted arrays | Two pointers |
+| 07 | Valid parentheses | Stack |
+| 08 | Maximum subarray sum | Kadane's algorithm / dynamic programming |
+| 09 | Remove duplicates from a sorted array | Two pointers |
+| 10 | Merge intervals | Sorting and sweep |
+| 11 | Longest substring without repeating characters | Sliding window |
+| 12 | Reverse a linked list | Pointers |
+| 13 | Detect a cycle in a linked list | Floyd's tortoise and hare |
+| 14 | Shortest path in an unweighted graph | Breadth-first search (BFS) |
+| 15 | Climbing stairs | Dynamic programming |
+| 16 | Fibonacci and binomial coefficient | Recursion (iterative bonus) |
 
-## Méthodes classiques
+## Common techniques
 
-### 1. Clarifier le problème avant de coder
+### 1. Understand the problem before coding
 
-Précise le format des entrées et sorties, les contraintes, les doublons,
-l'ordre attendu et le comportement sur une entrée vide ou invalide. Écris un
-ou deux exemples, puis identifie les cas limites.
+Clarify the input and output formats, constraints, duplicates, expected order,
+and behavior for empty or invalid input. Write one or two examples, then
+identify edge cases.
 
-### 2. Mesurer la complexité
+### 2. Analyze complexity
 
-Exprime le temps et la mémoire supplémentaires en fonction de la taille `n` :
+Express time and extra space in terms of input size `n`:
 
-- `O(1)` : mémoire ou travail constant.
-- `O(log n)` : l'espace de recherche est réduit à chaque étape, comme en
-  recherche binaire.
-- `O(n)` : un ou quelques parcours linéaires.
-- `O(n log n)` : souvent le coût d'un tri.
-- `O(n²)` : souvent deux parcours imbriqués.
+- `O(1)`: constant work or memory.
+- `O(log n)`: the search space is reduced at each step, as in binary search.
+- `O(n)`: one or a few linear passes.
+- `O(n log n)`: often the cost of sorting.
+- `O(n²)`: often two nested passes.
 
-Évalue séparément le temps et la mémoire. Une table de hachage peut réduire le
-temps d'une solution quadratique à `O(n)`, au prix de `O(n)` mémoire.
+Evaluate time and space separately. A hash map can reduce a quadratic-time
+solution to `O(n)` time at the cost of `O(n)` extra space.
 
-### 3. Partir d'une solution simple, puis l'améliorer
+### 3. Start with a simple solution, then improve it
 
-Une recherche exhaustive sert souvent de point de départ. Vérifie sa
-correction, calcule sa complexité, puis cherche une structure ou un invariant
-qui évite de refaire le même travail. Une optimisation ne vaut que si elle
-préserve le comportement attendu.
+Brute force is often a useful starting point. Verify its correctness, analyze
+its complexity, then look for a data structure or invariant that avoids
+repeating work. An optimization is only useful if it preserves the expected
+behavior.
 
-### 4. Tableaux et chaînes
+### 4. Arrays and strings
 
-- **Deux pointeurs** : avancer depuis les deux extrémités, ou parcourir deux
-  séquences triées. Utile pour les palindromes et les fusions.
-- **Fenêtre glissante** : maintenir une fenêtre valide et la déplacer sans
-  recalculer tout son contenu. Utile pour les sous-tableaux ou sous-chaînes
-  contigus.
-- **Table de hachage / ensemble** : compter des occurrences ou tester une
-  appartenance en temps moyen `O(1)`. Utile pour Two Sum et les anagrammes.
-- **Tri puis balayage** : trier les éléments, puis les parcourir une fois pour
-  combiner des plages ou détecter des chevauchements.
+- **Two pointers**: move inward from both ends, or traverse two sorted
+  sequences. Useful for palindromes and merging.
+- **Sliding window**: maintain a valid window and move it without recalculating
+  its entire contents. Useful for contiguous subarrays or substrings.
+- **Hash map / set**: count occurrences or check membership in average `O(1)`
+  time. Useful for Two Sum and anagrams.
+- **Sort and sweep**: sort the elements, then scan once to combine ranges or
+  detect overlaps.
 
-### 5. Pile et file
+### 5. Stacks and queues
 
-- Une **pile** suit le principe dernier entré, premier sorti (LIFO). Elle
-  convient aux parenthèses, à l'analyse d'expressions et aux parcours en
-  profondeur itératifs.
-- Une **file** suit le principe premier entré, premier sorti (FIFO). Avec une
-  file, le parcours en largeur (BFS) visite un graphe par distance croissante
-  et trouve un plus court chemin dans un graphe non pondéré.
+- A **stack** is last in, first out (LIFO). It works well for parentheses,
+  expression parsing, and iterative depth-first traversals.
+- A **queue** is first in, first out (FIFO). Breadth-first search (BFS) visits
+  a graph in order of increasing distance and finds a shortest path in an
+  unweighted graph.
 
-Pour un parcours de graphe, garde un ensemble `visited` afin de ne pas visiter
-un sommet plusieurs fois ni boucler sur un cycle.
+When traversing a graph, keep a `visited` set to avoid revisiting vertices or
+getting stuck in a cycle.
 
-### 6. Recherche binaire
+### 6. Binary search
 
-Sur des données triées, compare l'élément du milieu à la cible et élimine
-chaque fois la moitié impossible. L'algorithme prend `O(log n)` temps.
-Maintiens clairement les bornes de recherche et vérifie les cas limites
-(tableau vide, un élément, cible absente).
+For sorted data, compare the middle element with the target and discard the
+half that cannot contain it. This takes `O(log n)` time. Keep the search
+bounds clear and check edge cases (empty input, one element, missing target).
 
-### 7. Listes chaînées et pointeurs
+### 7. Linked lists and pointers
 
-Conserve une référence vers le prochain nœud avant de modifier un lien.
-Pour détecter un cycle, le pointeur lent avance d'un nœud et le rapide de deux :
-ils se rencontrent s'il existe un cycle. Ces techniques utilisent `O(1)`
-mémoire supplémentaire.
+Keep a reference to the next node before changing a link. To detect a cycle,
+move a slow pointer by one node and a fast pointer by two; they meet if a cycle
+exists. These techniques use `O(1)` extra space.
 
-### 8. Diviser pour régner et récursion
+### 8. Divide and conquer and recursion
 
-Décompose le problème en sous-problèmes plus petits, résous-les, puis combine
-les résultats. Définis toujours le cas de base et assure-toi que chaque appel
-se rapproche de ce cas. Considère aussi la profondeur de pile.
+Break the problem into smaller subproblems, solve them, then combine the
+results. Always define the base case and make sure each call moves closer to
+it. Also consider the call-stack depth.
 
-### 9. Programmation dynamique
+### 9. Dynamic programming
 
-Quand des sous-problèmes se répètent, mémorise leurs résultats (mémoïsation)
-ou calcule-les dans un ordre défini (tabulation). Identifie :
+When subproblems repeat, store their results (memoization) or compute them in
+a defined order (tabulation). Identify:
 
-1. l'état qui décrit un sous-problème ;
-2. la relation de récurrence ;
-3. les cas de base ;
-4. l'ordre de calcul et la mémoire nécessaire.
+1. the state that describes a subproblem;
+2. the recurrence relation;
+3. the base cases;
+4. the computation order and required memory.
 
-Pour l'escalier, le nombre de façons d'atteindre `n` dépend des résultats pour
-`n - 1` et `n - 2`; seules les deux valeurs précédentes sont nécessaires.
+For climbing stairs, the number of ways to reach step `n` depends on the
+results for `n - 1` and `n - 2`; only the two previous values are needed.
 
-## Conseils d'entretien
+## Interview tips
 
-Explique l'idée avant l'implémentation, justifie l'invariant que tu maintiens,
-puis donne la complexité. Après avoir codé, teste une entrée vide, un seul
-élément, des doublons, des valeurs extrêmes et un cas où la réponse n'existe
-pas. Les solutions fournies incluent de petites assertions exécutables.
+Explain the idea before implementing it, justify the invariant you maintain,
+then state the complexity. After coding, test empty input, a single element,
+duplicates, extreme values, and a case where no answer exists. The provided
+solutions include small executable assertions.
