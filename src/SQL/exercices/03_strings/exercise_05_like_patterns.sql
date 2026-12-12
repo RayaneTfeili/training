@@ -1,0 +1,5 @@
+-- Database: bookshop
+-- 1. Find customers whose name starts with 'A'.
+-- 2. Find customers whose name contains 'son'.
+-- 3. Find products whose name has 'SQL' anywhere in it.
+-- 4. Find products whose name starts with any one character followed by 'ld'.

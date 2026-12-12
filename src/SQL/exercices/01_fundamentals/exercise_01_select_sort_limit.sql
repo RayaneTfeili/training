@@ -1,0 +1,4 @@
+-- Database: bookshop
+-- 1. Display the name, city, and signup date of every customer.
+-- 2. Display all orders, showing the most recent order first.
+-- 3. Show the three most expensive products.

@@ -1,0 +1,7 @@
+-- Database: bookshop
+-- 1. Find products that cost at least 10 and belong to category 1 or 2.
+--    Use parentheses to make the intended logic clear.
+-- 2. Find products that do not have a category assigned.
+-- 3. Find customers who do not live in Paris and signed up on or after
+--    2024-03-01.
+-- 4. Find products whose category_id is missing or does not match a category.

@@ -1,0 +1,6 @@
+-- Database: bookshop
+-- 1. Find products that cost more than 20.
+-- 2. Find orders whose status is 'delivered'.
+-- 3. Find customers who live in Paris or Berlin.
+-- 4. Find products priced between 10 and 25, inclusive.
+-- 5. Find orders with a status in the list 'pending' and 'shipped'.

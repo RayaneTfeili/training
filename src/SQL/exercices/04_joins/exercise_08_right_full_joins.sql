@@ -1,0 +1,8 @@
+-- Database: bookshop
+-- 1. Use a RIGHT JOIN to show every product and its category name, including
+--    categories that currently have no matching product. Start with products
+--    on the left and categories on the right.
+-- 2. Use a FULL OUTER JOIN to show all categories and products, including
+--    products with no matching category and categories with no products.
+-- 3. In a comment, explain why a LEFT JOIN can produce the same rows as the
+--    RIGHT JOIN in task 1 if you reverse the table order.

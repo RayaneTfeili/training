@@ -1,0 +1,5 @@
+-- Database: pet_shelter
+-- 1. Show every adopter name in uppercase.
+-- 2. Show each pet name in lowercase and its character count.
+-- 3. Display each adopter's name together with their city as one column
+--    named adopter_and_city. Separate the values with ' - '.

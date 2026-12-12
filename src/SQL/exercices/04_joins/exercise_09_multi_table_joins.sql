@@ -1,0 +1,7 @@
+-- Database: pet_shelter
+-- 1. Show each adoption's pet name, species, adopter name, and adoption date.
+--    Join all three tables using their related IDs.
+-- 2. Show the name of each adopter who has adopted a pet and the name of the
+--    pet they adopted.
+-- 3. Bonus: List every adopter and the pet names they adopted, retaining
+--    adopters who have not adopted a pet.

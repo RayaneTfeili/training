@@ -1,0 +1,5 @@
+-- Database: bookshop
+-- 1. List each city in which at least one customer lives, without duplicates.
+-- 2. Show each customer's name and city. Name the output columns customer_name
+--    and home_city using AS.
+-- 3. Show each product name and price, naming the price column item_price.

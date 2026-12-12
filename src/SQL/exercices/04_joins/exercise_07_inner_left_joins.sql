@@ -1,0 +1,6 @@
+-- Database: bookshop
+-- 1. Use an INNER JOIN to show order IDs, customer names, and order dates.
+-- 2. Use a LEFT JOIN to list every customer and any order they have placed.
+--    Customers without orders should still appear.
+-- 3. Show every pet and its adoption date, including pets that have not
+--    been adopted.
