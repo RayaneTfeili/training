@@ -30,6 +30,10 @@ The algorithm solutions folder is currently named `sol/`; it serves the same pur
 
 For SQL and Polars, practice reading the input and expected output, selecting the right operations, and checking edge cases. For algorithms, focus on recognizing the pattern, explaining the complexity, and testing boundary conditions. Aim for clear, reliable solutions rather than cleverness for its own sake.
 
+## Advanced Learning Resources
+
+For videos and other resources on system design, data engineering, and generative AI, see [advanced_learning.md](./advanced_learning.md).
+
 ## Two-Week Spaced-Repetition Plan
 
 Use spaced repetition with **active recall**: attempt to retrieve and apply what you learned before looking at notes or solutions. Re-solving an exercise from memory is more useful than rereading its answer. Mix SQL, Polars, and algorithms across the week so you practice choosing the right tool as well as remembering each topic.
