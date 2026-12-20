@@ -16,6 +16,7 @@ This page is a growing collection of articles, blog posts, and videos for learni
 
 ## AI Engineering
 
+- [Why Your AI Agent Keeps Forgetting (and Getting Slower)](https://www.youtube.com/watch?v=RvJ6UpR2oj8) — Google Cloud Tech
 - [Don't Train the Model, Evolve the Harness](https://www.youtube.com/watch?v=yZS9o1nhwBw) — Hugging Face
 - [Skill Distill](https://github.com/sybil-solutions/skill-distill) — Distill successful coding sessions into reusable skills that open-weight models can follow
 - [DeepSeek Chat Demo](https://github.com/deepseek-ai/chat-demo) — Open-source chat interface demo from DeepSeek
