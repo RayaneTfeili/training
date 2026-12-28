@@ -20,6 +20,7 @@ The [system design notes](./advcaned_learning/system_design/system_design.md) co
 
 The advanced learning area also contains practical exercises for:
 
+- [**Agentic Project**](./advanced_learning/Agentic_Project.md): resources for building AI agents with Text-to-SQL, RAG, MCP, and prompt caching.
 - [**System design**](./advcaned_learning/system_design/): notes and Python exercises covering URL shorteners, view counters, and text search.
 - [**FastAPI**](./advcaned_learning/FastAPI/): HTTP APIs, routes, GET/POST/PUT/PATCH/DELETE methods, Pydantic validation, and API testing.
 - [**Docker**](./advcaned_learning/Docker/): containers, images, Dockerfiles, Docker Compose, and a FastAPI deployment example.
